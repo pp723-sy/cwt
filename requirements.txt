@@ -1,0 +1,4 @@
+torch>=2.0
+timm>=0.9
+numpy>=1.24,<2.0
+PyWavelets>=1.4
